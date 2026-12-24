@@ -35,7 +35,7 @@ Every project links to its source, and each web app to a live demo.
 | **[Rys](https://github.com/me-adityaraj8/career-os)**<br/>[live ↗](https://rys-eight.vercel.app) | Job-search workspace. Kanban drag-and-drop that persists atomically, and AI behind a provider-agnostic gateway with a deterministic mock mode. | `React` `Express` `PostgreSQL` `Docker` |
 | **[Parley](https://github.com/me-adityaraj8/parley)**<br/>[live ↗](https://parley-taupe-phi.vercel.app) | P2P video calling — **media never touches a server**. WebRTC mesh, Perfect Negotiation, Durable Objects signalling. 56 tests. | `Next.js 15` `WebRTC` `Cloudflare` |
 | **[Kairo](https://github.com/me-adityaraj8/kairo)**<br/>[live ↗](https://kairo-olive-beta.vercel.app) | Gamified task tracker. XP, gold and streaks all computed **server-side**, so the client can't cheat them. | `Next.js 14` `Prisma` `NextAuth` |
-| **[QRGen](https://github.com/me-adityaraj8/qrgen)**<br/>Chrome extension | Offline QR generator for links, Wi-Fi, contacts and more. **Every visual style is decode-tested** so styled codes still scan, and nothing leaves the browser. | `React` `TypeScript` `Vitest` |
+| **[QRGen](https://github.com/me-adityaraj8/qrgen)**<br/>[live ↗](https://qrgen-eight-tau.vercel.app) | QR generator for links, Wi-Fi, contacts and more, on the web and as an offline Chrome extension. **Every visual style is decode-tested** so styled codes still scan, and nothing leaves the browser. | `React` `TypeScript` `Vitest` |
 
 ## Contributions
 
