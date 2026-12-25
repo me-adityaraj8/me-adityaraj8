@@ -317,7 +317,7 @@
 .c52_3 { animation:kc52_3 23.9s linear infinite; }
 @keyframes kc52_4 { 0.0% { fill:#39d353; } 66.059% { fill:#39d353; } 66.109% { fill:#b7ffd0; } 66.527% { fill:#8affc1; } 67.782% { fill:#39d353; } 70.293% { fill:#26a641; } 74.895% { fill:#006d32; } 86.142% { fill:#006d32; } 86.192% { fill:#161b22; } 100% { fill:#161b22; } }
 .c52_4 { animation:kc52_4 23.9s linear infinite; }
-@keyframes kc52_5 { 0.0% { fill:#26a641; } 66.477% { fill:#26a641; } 66.527% { fill:#b7ffd0; } 66.946% { fill:#8affc1; } 68.201% { fill:#39d353; } 70.711% { fill:#26a641; } 75.314% { fill:#006d32; } 86.561% { fill:#006d32; } 86.611% { fill:#161b22; } 100% { fill:#161b22; } }
+@keyframes kc52_5 { 0.0% { fill:#39d353; } 66.477% { fill:#39d353; } 66.527% { fill:#b7ffd0; } 66.946% { fill:#8affc1; } 68.201% { fill:#39d353; } 70.711% { fill:#26a641; } 75.314% { fill:#006d32; } 86.561% { fill:#006d32; } 86.611% { fill:#161b22; } 100% { fill:#161b22; } }
 .c52_5 { animation:kc52_5 23.9s linear infinite; }
 @keyframes m1 { 0% { opacity:0; } 0.0% { opacity:1; } 0.418% { opacity:0; } 100% { opacity:0; } }
 .m1 { animation:m1 23.9s steps(1,end) infinite; }
@@ -854,7 +854,7 @@
   <rect class="c52_2" x="744" y="54" width="11" height="11" rx="2.5" fill="#26a641"/>
   <rect class="c52_3" x="744" y="68" width="11" height="11" rx="2.5" fill="#006d32"/>
   <rect class="c52_4" x="744" y="82" width="11" height="11" rx="2.5" fill="#39d353"/>
-  <rect class="c52_5" x="744" y="96" width="11" height="11" rx="2.5" fill="#26a641"/>
+  <rect class="c52_5" x="744" y="96" width="11" height="11" rx="2.5" fill="#39d353"/>
   <text class="lab" x="44" y="14">jan</text>
   <text class="lab" x="100" y="14">feb</text>
   <text class="lab" x="156" y="14">mar</text>
@@ -875,89 +875,89 @@
   <rect x="679" y="132" width="11" height="11" rx="2.5" fill="#39d353"/>
   <text class="lab" x="701" y="141">more</text>
   <text class="lab" x="16" y="141">$ commits eaten:</text>
-  <text class="cnt m1" opacity="0" x="118" y="141">4/942</text>
-  <text class="cnt m2" opacity="0" x="118" y="141">5/942</text>
-  <text class="cnt m3" opacity="0" x="118" y="141">9/942</text>
-  <text class="cnt m4" opacity="0" x="118" y="141">11/942</text>
-  <text class="cnt m5" opacity="0" x="118" y="141">15/942</text>
-  <text class="cnt m6" opacity="0" x="118" y="141">17/942</text>
-  <text class="cnt m7" opacity="0" x="118" y="141">18/942</text>
-  <text class="cnt m8" opacity="0" x="118" y="141">19/942</text>
-  <text class="cnt m9" opacity="0" x="118" y="141">20/942</text>
-  <text class="cnt m10" opacity="0" x="118" y="141">21/942</text>
-  <text class="cnt m11" opacity="0" x="118" y="141">25/942</text>
-  <text class="cnt m12" opacity="0" x="118" y="141">27/942</text>
-  <text class="cnt m13" opacity="0" x="118" y="141">29/942</text>
-  <text class="cnt m14" opacity="0" x="118" y="141">47/942</text>
-  <text class="cnt m15" opacity="0" x="118" y="141">56/942</text>
-  <text class="cnt m16" opacity="0" x="118" y="141">58/942</text>
-  <text class="cnt m17" opacity="0" x="118" y="141">64/942</text>
-  <text class="cnt m18" opacity="0" x="118" y="141">66/942</text>
-  <text class="cnt m19" opacity="0" x="118" y="141">84/942</text>
-  <text class="cnt m20" opacity="0" x="118" y="141">93/942</text>
-  <text class="cnt m21" opacity="0" x="118" y="141">96/942</text>
-  <text class="cnt m22" opacity="0" x="118" y="141">100/942</text>
-  <text class="cnt m23" opacity="0" x="118" y="141">106/942</text>
-  <text class="cnt m24" opacity="0" x="118" y="141">108/942</text>
-  <text class="cnt m25" opacity="0" x="118" y="141">144/942</text>
-  <text class="cnt m26" opacity="0" x="118" y="141">146/942</text>
-  <text class="cnt m27" opacity="0" x="118" y="141">150/942</text>
-  <text class="cnt m28" opacity="0" x="118" y="141">152/942</text>
-  <text class="cnt m29" opacity="0" x="118" y="141">155/942</text>
-  <text class="cnt m30" opacity="0" x="118" y="141">156/942</text>
-  <text class="cnt m31" opacity="0" x="118" y="141">160/942</text>
-  <text class="cnt m32" opacity="0" x="118" y="141">161/942</text>
-  <text class="cnt m33" opacity="0" x="118" y="141">163/942</text>
-  <text class="cnt m34" opacity="0" x="118" y="141">164/942</text>
-  <text class="cnt m35" opacity="0" x="118" y="141">167/942</text>
-  <text class="cnt m36" opacity="0" x="118" y="141">182/942</text>
-  <text class="cnt m37" opacity="0" x="118" y="141">183/942</text>
-  <text class="cnt m38" opacity="0" x="118" y="141">184/942</text>
-  <text class="cnt m39" opacity="0" x="118" y="141">187/942</text>
-  <text class="cnt m40" opacity="0" x="118" y="141">189/942</text>
-  <text class="cnt m41" opacity="0" x="118" y="141">211/942</text>
-  <text class="cnt m42" opacity="0" x="118" y="141">229/942</text>
-  <text class="cnt m43" opacity="0" x="118" y="141">232/942</text>
-  <text class="cnt m44" opacity="0" x="118" y="141">235/942</text>
-  <text class="cnt m45" opacity="0" x="118" y="141">242/942</text>
-  <text class="cnt m46" opacity="0" x="118" y="141">243/942</text>
-  <text class="cnt m47" opacity="0" x="118" y="141">249/942</text>
-  <text class="cnt m48" opacity="0" x="118" y="141">254/942</text>
-  <text class="cnt m49" opacity="0" x="118" y="141">260/942</text>
-  <text class="cnt m50" opacity="0" x="118" y="141">281/942</text>
-  <text class="cnt m51" opacity="0" x="118" y="141">283/942</text>
-  <text class="cnt m52" opacity="0" x="118" y="141">299/942</text>
-  <text class="cnt m53" opacity="0" x="118" y="141">303/942</text>
-  <text class="cnt m54" opacity="0" x="118" y="141">307/942</text>
-  <text class="cnt m55" opacity="0" x="118" y="141">308/942</text>
-  <text class="cnt m56" opacity="0" x="118" y="141">343/942</text>
-  <text class="cnt m57" opacity="0" x="118" y="141">353/942</text>
-  <text class="cnt m58" opacity="0" x="118" y="141">355/942</text>
-  <text class="cnt m59" opacity="0" x="118" y="141">356/942</text>
-  <text class="cnt m60" opacity="0" x="118" y="141">359/942</text>
-  <text class="cnt m61" opacity="0" x="118" y="141">360/942</text>
-  <text class="cnt m62" opacity="0" x="118" y="141">392/942</text>
-  <text class="cnt m63" opacity="0" x="118" y="141">395/942</text>
-  <text class="cnt m64" opacity="0" x="118" y="141">396/942</text>
-  <text class="cnt m65" opacity="0" x="118" y="141">399/942</text>
-  <text class="cnt m66" opacity="0" x="118" y="141">419/942</text>
-  <text class="cnt m67" opacity="0" x="118" y="141">435/942</text>
-  <text class="cnt m68" opacity="0" x="118" y="141">458/942</text>
-  <text class="cnt m69" opacity="0" x="118" y="141">460/942</text>
-  <text class="cnt m70" opacity="0" x="118" y="141">462/942</text>
-  <text class="cnt m71" opacity="0" x="118" y="141">464/942</text>
-  <text class="cnt m72" opacity="0" x="118" y="141">475/942</text>
-  <text class="cnt m73" opacity="0" x="118" y="141">493/942</text>
-  <text class="cnt m74" opacity="0" x="118" y="141">517/942</text>
-  <text class="cnt m75" opacity="0" x="118" y="141">530/942</text>
-  <text class="cnt m76" opacity="0" x="118" y="141">574/942</text>
-  <text class="cnt m77" opacity="0" x="118" y="141">600/942</text>
-  <text class="cnt m78" opacity="0" x="118" y="141">613/942</text>
-  <text class="cnt m79" opacity="0" x="118" y="141">621/942</text>
-  <text class="cnt m80" opacity="0" x="118" y="141">636/942</text>
-  <text class="cnt m81" opacity="0" x="118" y="141">658/942</text>
-  <text class="cnt m82" opacity="0" x="118" y="141">886/942</text>
-  <text class="cnt m83" opacity="0" x="118" y="141">927/942</text>
-  <text class="cnt m84" opacity="0" x="118" y="141">942/942</text>
+  <text class="cnt m1" opacity="0" x="118" y="141">4/959</text>
+  <text class="cnt m2" opacity="0" x="118" y="141">5/959</text>
+  <text class="cnt m3" opacity="0" x="118" y="141">9/959</text>
+  <text class="cnt m4" opacity="0" x="118" y="141">11/959</text>
+  <text class="cnt m5" opacity="0" x="118" y="141">15/959</text>
+  <text class="cnt m6" opacity="0" x="118" y="141">17/959</text>
+  <text class="cnt m7" opacity="0" x="118" y="141">18/959</text>
+  <text class="cnt m8" opacity="0" x="118" y="141">19/959</text>
+  <text class="cnt m9" opacity="0" x="118" y="141">20/959</text>
+  <text class="cnt m10" opacity="0" x="118" y="141">21/959</text>
+  <text class="cnt m11" opacity="0" x="118" y="141">25/959</text>
+  <text class="cnt m12" opacity="0" x="118" y="141">27/959</text>
+  <text class="cnt m13" opacity="0" x="118" y="141">29/959</text>
+  <text class="cnt m14" opacity="0" x="118" y="141">47/959</text>
+  <text class="cnt m15" opacity="0" x="118" y="141">56/959</text>
+  <text class="cnt m16" opacity="0" x="118" y="141">58/959</text>
+  <text class="cnt m17" opacity="0" x="118" y="141">64/959</text>
+  <text class="cnt m18" opacity="0" x="118" y="141">66/959</text>
+  <text class="cnt m19" opacity="0" x="118" y="141">84/959</text>
+  <text class="cnt m20" opacity="0" x="118" y="141">93/959</text>
+  <text class="cnt m21" opacity="0" x="118" y="141">96/959</text>
+  <text class="cnt m22" opacity="0" x="118" y="141">100/959</text>
+  <text class="cnt m23" opacity="0" x="118" y="141">106/959</text>
+  <text class="cnt m24" opacity="0" x="118" y="141">108/959</text>
+  <text class="cnt m25" opacity="0" x="118" y="141">144/959</text>
+  <text class="cnt m26" opacity="0" x="118" y="141">146/959</text>
+  <text class="cnt m27" opacity="0" x="118" y="141">150/959</text>
+  <text class="cnt m28" opacity="0" x="118" y="141">152/959</text>
+  <text class="cnt m29" opacity="0" x="118" y="141">155/959</text>
+  <text class="cnt m30" opacity="0" x="118" y="141">156/959</text>
+  <text class="cnt m31" opacity="0" x="118" y="141">160/959</text>
+  <text class="cnt m32" opacity="0" x="118" y="141">161/959</text>
+  <text class="cnt m33" opacity="0" x="118" y="141">163/959</text>
+  <text class="cnt m34" opacity="0" x="118" y="141">164/959</text>
+  <text class="cnt m35" opacity="0" x="118" y="141">167/959</text>
+  <text class="cnt m36" opacity="0" x="118" y="141">182/959</text>
+  <text class="cnt m37" opacity="0" x="118" y="141">183/959</text>
+  <text class="cnt m38" opacity="0" x="118" y="141">184/959</text>
+  <text class="cnt m39" opacity="0" x="118" y="141">187/959</text>
+  <text class="cnt m40" opacity="0" x="118" y="141">189/959</text>
+  <text class="cnt m41" opacity="0" x="118" y="141">211/959</text>
+  <text class="cnt m42" opacity="0" x="118" y="141">229/959</text>
+  <text class="cnt m43" opacity="0" x="118" y="141">232/959</text>
+  <text class="cnt m44" opacity="0" x="118" y="141">235/959</text>
+  <text class="cnt m45" opacity="0" x="118" y="141">242/959</text>
+  <text class="cnt m46" opacity="0" x="118" y="141">243/959</text>
+  <text class="cnt m47" opacity="0" x="118" y="141">249/959</text>
+  <text class="cnt m48" opacity="0" x="118" y="141">254/959</text>
+  <text class="cnt m49" opacity="0" x="118" y="141">260/959</text>
+  <text class="cnt m50" opacity="0" x="118" y="141">281/959</text>
+  <text class="cnt m51" opacity="0" x="118" y="141">283/959</text>
+  <text class="cnt m52" opacity="0" x="118" y="141">299/959</text>
+  <text class="cnt m53" opacity="0" x="118" y="141">303/959</text>
+  <text class="cnt m54" opacity="0" x="118" y="141">307/959</text>
+  <text class="cnt m55" opacity="0" x="118" y="141">308/959</text>
+  <text class="cnt m56" opacity="0" x="118" y="141">343/959</text>
+  <text class="cnt m57" opacity="0" x="118" y="141">353/959</text>
+  <text class="cnt m58" opacity="0" x="118" y="141">355/959</text>
+  <text class="cnt m59" opacity="0" x="118" y="141">356/959</text>
+  <text class="cnt m60" opacity="0" x="118" y="141">359/959</text>
+  <text class="cnt m61" opacity="0" x="118" y="141">360/959</text>
+  <text class="cnt m62" opacity="0" x="118" y="141">392/959</text>
+  <text class="cnt m63" opacity="0" x="118" y="141">395/959</text>
+  <text class="cnt m64" opacity="0" x="118" y="141">396/959</text>
+  <text class="cnt m65" opacity="0" x="118" y="141">399/959</text>
+  <text class="cnt m66" opacity="0" x="118" y="141">419/959</text>
+  <text class="cnt m67" opacity="0" x="118" y="141">435/959</text>
+  <text class="cnt m68" opacity="0" x="118" y="141">458/959</text>
+  <text class="cnt m69" opacity="0" x="118" y="141">460/959</text>
+  <text class="cnt m70" opacity="0" x="118" y="141">462/959</text>
+  <text class="cnt m71" opacity="0" x="118" y="141">464/959</text>
+  <text class="cnt m72" opacity="0" x="118" y="141">475/959</text>
+  <text class="cnt m73" opacity="0" x="118" y="141">493/959</text>
+  <text class="cnt m74" opacity="0" x="118" y="141">517/959</text>
+  <text class="cnt m75" opacity="0" x="118" y="141">530/959</text>
+  <text class="cnt m76" opacity="0" x="118" y="141">574/959</text>
+  <text class="cnt m77" opacity="0" x="118" y="141">617/959</text>
+  <text class="cnt m78" opacity="0" x="118" y="141">630/959</text>
+  <text class="cnt m79" opacity="0" x="118" y="141">638/959</text>
+  <text class="cnt m80" opacity="0" x="118" y="141">653/959</text>
+  <text class="cnt m81" opacity="0" x="118" y="141">675/959</text>
+  <text class="cnt m82" opacity="0" x="118" y="141">903/959</text>
+  <text class="cnt m83" opacity="0" x="118" y="141">944/959</text>
+  <text class="cnt m84" opacity="0" x="118" y="141">959/959</text>
   
 </svg>
