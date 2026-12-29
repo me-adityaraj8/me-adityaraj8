@@ -31,23 +31,25 @@ Every project links to its source, and each web app to a live demo.
 
 | Project | What's interesting | Stack |
 | :--- | :--- | :--- |
-| **[Tipoff](https://github.com/me-adityaraj8/tipoff)**<br/>[live ↗](https://me-adityaraj8.github.io/tipoff/) | AI agent that watches prices and alerts you only when a deal is real. Code checks price, stock and version; the AI judges the rest. **36 of 36 right on my test set**, against 13 for comparing prices alone. | `AI Agents` `LangGraph` `LangChain` `MCP` `LLM Evals` `Python` `FastAPI` `PostgreSQL` `Docker` `CI/CD` |
-| **[Gitlas](https://github.com/me-adityaraj8/Gitlas)**<br/>[live ↗](https://gitlas.com) | Maps any public GitHub repo, writes its wiki and answers questions about it. **Every citation is checked against the code**, and it shows what a pull request could break. | `RAG` `Vector Search` `pgvector` `Python` `FastAPI` `TypeScript` `React` `Docker` `GitHub Actions` |
-| **[Velora](https://github.com/me-adityaraj8/crunchweek-cit-scheduler)**<br/>[live ↗](https://velora-campus.vercel.app) | Campus timetable, exam and venue scheduler, built by our team for the final of TechZephyr 4.0 at IIT Bhubaneswar (**top 10 of 500+ teams**). I wrote the **CP-SAT solver and rule checker**: 0 hard violations on the hackathon's validator, and disruptions repaired with the fewest moves. 500+ tests. | `Python` `FastAPI` `OR-Tools` `React` `TypeScript` `PostgreSQL` `REST API` |
-| **[Rys](https://github.com/me-adityaraj8/Rys)**<br/>[live ↗](https://rys-eight.vercel.app) | Job-search workspace. Kanban drag-and-drop that persists atomically, and AI behind a provider-agnostic gateway with a deterministic mock mode. | `LLM APIs` `TypeScript` `React` `Node.js` `Express` `PostgreSQL` `REST API` `Docker` |
-| **[Parley](https://github.com/me-adityaraj8/parley)**<br/>[live ↗](https://parley-taupe-phi.vercel.app) | P2P video calling — **media never touches a server**. WebRTC mesh, Perfect Negotiation, Durable Objects signalling. 56 tests. | `Next.js 15` `TypeScript` `WebRTC` `WebSockets` `Cloudflare Workers` `Serverless` |
-| **[Kairo](https://github.com/me-adityaraj8/kairo)**<br/>[live ↗](https://kairo-olive-beta.vercel.app) | Gamified task tracker. XP, gold and streaks all computed **server-side**, so the client can't cheat them. | `Next.js 14` `TypeScript` `PostgreSQL` `Prisma` `NextAuth` `REST API` `Tailwind CSS` |
-| **[QRGen](https://github.com/me-adityaraj8/qrgen)**<br/>[live ↗](https://qrgen-eight-tau.vercel.app) | QR generator for links, Wi-Fi, contacts and more, on the web and as an offline Chrome extension. **Every visual style is decode-tested** so styled codes still scan, and nothing leaves the browser. | `React` `TypeScript` `Vite` `Manifest V3` `Vitest` `E2E Testing` |
+| **[Tipoff](https://github.com/me-adityaraj8/tipoff)**<br/>[live ↗](https://me-adityaraj8.github.io/tipoff/) | AI agent that only alerts you to real deals. **36/36 on my test set** (price alone: 13). | `AI Agents` `LangGraph` `LangChain` `MCP` `LLM Evals` `Python` `FastAPI` `PostgreSQL` `Docker` `CI/CD` |
+| **[Gitlas](https://github.com/me-adityaraj8/Gitlas)**<br/>[live ↗](https://gitlas.com) | AI wiki and Q&A for any public GitHub repo. **Every citation links to real code.** | `RAG` `Vector Search` `pgvector` `Python` `FastAPI` `TypeScript` `React` `Docker` `GitHub Actions` |
+| **[Velora](https://github.com/me-adityaraj8/crunchweek-cit-scheduler)**<br/>[live ↗](https://velora-campus.vercel.app) | Campus scheduler, **top 10 of 500+ teams** at IIT Bhubaneswar. My solver: **0 clashes.** | `Python` `FastAPI` `OR-Tools` `React` `TypeScript` `PostgreSQL` `REST API` |
+| **[Rys](https://github.com/me-adityaraj8/Rys)**<br/>[live ↗](https://rys-eight.vercel.app) | AI job-search workspace. **One-click import from 5 hiring platforms.** | `LLM APIs` `TypeScript` `React` `Node.js` `Express` `PostgreSQL` `REST API` `Docker` |
+| **[Parley](https://github.com/me-adityaraj8/parley)**<br/>[live ↗](https://parley-taupe-phi.vercel.app) | Peer-to-peer video calls in the browser. **Media never touches a server.** | `Next.js 15` `TypeScript` `WebRTC` `WebSockets` `Cloudflare Workers` `Serverless` |
+| **[Kairo](https://github.com/me-adityaraj8/kairo)**<br/>[live ↗](https://kairo-olive-beta.vercel.app) | A to-do list that plays like an RPG. **XP can't be forged or claimed twice.** | `Next.js 14` `TypeScript` `PostgreSQL` `Prisma` `NextAuth` `REST API` `Tailwind CSS` |
+| **[QRGen](https://github.com/me-adityaraj8/qrgen)**<br/>[live ↗](https://qrgen-eight-tau.vercel.app) | Styled QR codes: web app and Chrome extension. **Every style is tested to scan.** | `React` `TypeScript` `Vite` `Manifest V3` `Vitest` `E2E Testing` |
 
 ## Contributions
 
+**5 merged PRs:** 4 in [nanocoder](https://github.com/Nano-Collective/nanocoder), a terminal coding agent with 2.6k stars, and 1 in freeCodeCamp (460k stars).
+
 | PR | Status | What I fixed |
 | :--- | :--- | :--- |
-| **[nanocoder #1898](https://github.com/Nano-Collective/nanocoder/pull/1898)** | Merged | Open-source terminal coding agent with 2.6k stars. A mistyped flag like `nanocoder acp` now suggests *Did you mean "--acp"?* instead of failing with a bare error. Added unit and CLI integration tests, plus an Xcode setup guide for the Agent Client Protocol. |
-| **[nanocoder #1989](https://github.com/Nano-Collective/nanocoder/pull/1989)** | Merged | Closed two bug reports in the agent's tool-call handling: showed the first no longer happens on current main, removed the unused XML-validation marker, and made `processToolUse` return errors instead of throwing. Reported two broken-XML cases outside its scope as [#2003](https://github.com/Nano-Collective/nanocoder/issues/2003). |
-| **[nanocoder #2162](https://github.com/Nano-Collective/nanocoder/pull/2162)** | Merged | Fixed #2003: a tool call with an unclosed XML tag used to end the turn or run with empty arguments. Now nothing runs, and the model is told which tag is broken so it can retry. |
-| **[nanocoder #2226](https://github.com/Nano-Collective/nanocoder/pull/2226)** | Merged | Follow-up from the maintainer's review: a tag named after the tool inside its own call now parses correctly, by pairing opening and closing tags the way brackets pair. |
-| **[freeCodeCamp #71332](https://github.com/freeCodeCamp/freeCodeCamp/pull/71332)** | Merged | First contribution to freeCodeCamp: fixed a sentence fragment in a Python curriculum test hint, verified against the repo's curriculum test suite. |
+| **[nanocoder #1898](https://github.com/Nano-Collective/nanocoder/pull/1898)** | Merged | Flags typed without dashes now get a hint: *Did you mean "--acp"?* |
+| **[nanocoder #1989](https://github.com/Nano-Collective/nanocoder/pull/1989)** | Merged | Closed 2 bug reports: tool-call errors are now returned, not thrown. |
+| **[nanocoder #2162](https://github.com/Nano-Collective/nanocoder/pull/2162)** | Merged | Broken XML tool calls are now sent back to the model to retry. |
+| **[nanocoder #2226](https://github.com/Nano-Collective/nanocoder/pull/2226)** | Merged | Nested tags that share the tool's name now parse correctly. |
+| **[freeCodeCamp&nbsp;#71332](https://github.com/freeCodeCamp/freeCodeCamp/pull/71332)** | Merged | Fixed a broken hint in the Python curriculum. |
 
 ## Problem solving
 
