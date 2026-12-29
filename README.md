@@ -27,7 +27,7 @@ Co-founder of **[Kalaa SkillTech](https://kalaa-website.vercel.app)** — vocati
 
 Every project links to its source, and each web app to a live demo.
 
-## Selected work
+## Proof of work
 
 | Project | What's interesting | Stack |
 | :--- | :--- | :--- |
