@@ -70,7 +70,7 @@ any single rating.
   <picture>
     <source media="(prefers-color-scheme: dark)"  srcset="stack/stack.svg">
     <source media="(prefers-color-scheme: light)" srcset="stack/stack-light.svg">
-    <img src="stack/stack.svg" alt="Programming languages: C++, Python, JavaScript, TypeScript, SQL, Swift; Frontend engineering: React, Next.js, Tailwind CSS, Vite, Radix UI, Framer Motion, GSAP, TanStack Query; Backend engineering: Node.js, Express, FastAPI, REST APIs, WebSockets, WebRTC, Cloudflare Workers, OR-Tools; Generative AI &amp; RAG: LangGraph, LangChain, AI Agents, RAG, MCP, Vector Search, LLM Evals, Langfuse; Databases &amp; ORMs: PostgreSQL, pgvector, Supabase, Neon, Prisma, SQLAlchemy; Deployment &amp; tools: Git, GitHub, GitHub Actions, Docker, Vercel, Render, Vitest, Pytest" width="100%">
+    <img src="stack/stack.svg" alt="Programming languages: C++, Python, JavaScript, TypeScript, SQL, Swift; Frontend engineering: React, Next.js, Tailwind CSS, Vite, Radix UI, Framer Motion, GSAP, TanStack Query; Backend engineering: Node.js, Express, FastAPI, REST APIs, WebSockets, WebRTC, Cloudflare Workers, OR-Tools; Generative AI &amp; RAG: LangGraph, LangChain, AI Agents, RAG, MCP, Vector Search, LLM Evals, Langfuse; Databases &amp; ORMs: PostgreSQL, pgvector, Qdrant, Supabase, Neon, Prisma, SQLAlchemy; Deployment &amp; tools: Git, GitHub, GitHub Actions, Docker, Vercel, Render, Vitest, Pytest" width="100%">
   </picture>
 </p>
 
